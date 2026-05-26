@@ -3,13 +3,11 @@ const mongoose = require('mongoose');
 const cors = require('cors');
 const dotenv = require('dotenv');
 const path = require('path');
-import cors from 'cors';
+
 
 dotenv.config();
 
 const app = express();
-
-
 
 // Middleware
 app.use(cors({
